@@ -1,0 +1,36 @@
+{
+  "name": "nota",
+  "version": "1.0.0",
+  "description": "CLI tool for logging web articles with personal notes",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nota": "./bin/nota.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "cli",
+    "notes",
+    "articles",
+    "markdown"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "chalk": "^5.4.0",
+    "commander": "^13.0.0",
+    "gray-matter": "^4.0.3",
+    "open-graph-scraper": "^6.8.0",
+    "prompts": "^2.4.2",
+    "simple-git": "^3.27.0",
+    "slugify": "^1.6.6"
+  }
+}
